@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowDown, ArrowRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, MoveUpRight } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Code2, UsersRound, Mail, MapPin, MoveUpRight } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import ProjectCard from "@/components/ProjectCard";
 import ProjectVisual from "@/components/ProjectVisual";
@@ -15,7 +15,7 @@ export default function Home() {
         <h1>I build digital<br /><span>things that</span><br /><em>matter.</em></h1>
         <p className="hero-description">{profile.intro} Focused on clean engineering, thoughtful user experiences and turning ideas into working products.</p>
         <div className="hero-actions"><a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={16} /></a><a className="button button-ghost" href={profile.resume} target="_blank" rel="noreferrer">View resume <ArrowUpRight size={16} /></a></div>
-        <div className="hero-socials"><a href={profile.github} target="_blank" rel="noreferrer"><Github size={16} /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn</a><span><MapPin size={15} /> {profile.location}</span></div>
+        <div className="hero-socials"><a href={profile.github} target="_blank" rel="noreferrer"><Code2 size={16} /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><UsersRound size={16} /> LinkedIn</a><span><MapPin size={15} /> {profile.location}</span></div>
       </div>
       <div className="hero-art"><div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" /><div className="hero-monogram"><span>N</span><span>W</span><i>.</i></div><div className="hero-art-label label-top">SOFTWARE<br />DEVELOPER</div><div className="hero-art-label label-bottom">JAVA · WEB · BACKEND</div><div className="hero-coordinate">18°31' N<br />73°51' E</div></div>
       <a className="scroll-cue" href="#work"><span>SCROLL TO EXPLORE</span><ArrowDown size={14} /></a>
@@ -43,6 +43,6 @@ export default function Home() {
 
     <section className="section container" id="recognition"><SectionHeading eyebrow="MILESTONES & CREDENTIALS" title="Proof of progress." description="A few milestones from academics, technology and beyond." /><div className="recognition-grid"><div className="achievement-list">{achievements.map((item, index) => <div className="achievement-item" key={item.title}><span className="achievement-number">0{index + 1}</span><div><span className="achievement-tag">{item.tag}</span><h3>{item.title}</h3><p>{item.detail}</p></div><MoveUpRight size={17} /></div>)}</div><div className="cert-panel"><div className="cert-panel-head"><span>CERTIFICATIONS</span><span>05 ITEMS</span></div>{certifications.map((cert) => <div className="cert-item" key={cert.name}><div className="cert-mark">{cert.mark}</div><div><h3>{cert.name}</h3><p>{cert.issuer}</p><span>{cert.detail}</span></div><ArrowUpRight size={15} /></div>)}</div></div></section>
 
-    <section className="contact-section" id="contact"><div className="container contact-inner"><p className="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make something<br /><span>meaningful.</span></h2><p className="contact-copy">I'm open to connecting about software development roles, interesting projects and opportunities to learn and contribute.</p><a className="contact-email" href={`mailto:${profile.email}`}>{profile.email} <ArrowUpRight size={19} /></a><div className="contact-bottom"><div><a href={profile.github} target="_blank" rel="noreferrer"><Github size={17} /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={17} /> LinkedIn</a><a href={`mailto:${profile.email}`}><Mail size={17} /> Email</a></div><span>BASED IN PUNE, INDIA · OPEN TO OPPORTUNITIES</span></div></div></section>
+    <section className="contact-section" id="contact"><div className="container contact-inner"><p className="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's make something<br /><span>meaningful.</span></h2><p className="contact-copy">I'm open to connecting about software development roles, interesting projects and opportunities to learn and contribute.</p><a className="contact-email" href={`mailto:${profile.email}`}>{profile.email} <ArrowUpRight size={19} /></a><div className="contact-bottom"><div><a href={profile.github} target="_blank" rel="noreferrer"><Code2 size={17} /> GitHub</a><a href={profile.linkedin} target="_blank" rel="noreferrer"><UsersRound size={17} /> LinkedIn</a><a href={`mailto:${profile.email}`}><Mail size={17} /> Email</a></div><span>BASED IN PUNE, INDIA · OPEN TO OPPORTUNITIES</span></div></div></section>
   </main>;
 }
