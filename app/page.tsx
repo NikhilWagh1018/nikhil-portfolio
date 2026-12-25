@@ -35,7 +35,7 @@ export default function Home() {
     </div></section>
 
     <section className="section container" id="experience"><SectionHeading eyebrow="WHERE I'VE WORKED & LEARNED" title="Experience & education." description="The teams, institutions and learning that shaped my engineering journey." />
-      <div className="timeline-layout"><div className="timeline-column"><p className="column-label">EXPERIENCE</p>{experience.map((item) => <div className="timeline-item" key={item.company}><div className="timeline-marker" /><div className="timeline-date">{item.period}</div><h3>{item.role}</h3><div className="timeline-company">{item.company} <span>· {item.location}</span></div><p>{item.description}</p><span className="timeline-chip">Internship completed</span></div></div>
+      <div className="timeline-layout"><div className="timeline-column"><p className="column-label">EXPERIENCE</p>{experience.map((item) => <div className="timeline-item" key={item.company}><div className="timeline-marker" /><div className="timeline-date">{item.period}</div><h3>{item.role}</h3><div className="timeline-company">{item.company} <span>· {item.location}</span></div><p>{item.description}</p><span className="timeline-chip">Internship completed</span></div>)}</div>
       <div className="timeline-column education-column"><p className="column-label">EDUCATION</p>{education.map((item) => <div className="education-item" key={item.qualification}><div className="timeline-date">{item.period}</div><h3>{item.qualification}</h3><p>{item.institution}</p><span className="education-result">{item.result}</span></div>)}</div></div>
     </section>
 
